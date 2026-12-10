@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blog</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  (function(){var t=localStorage.getItem('theme');
+  if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+  document.documentElement.setAttribute('data-theme',t);})();
+</script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="nav-brand" href="../index.html"><span class="light">Your</span> Name</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">&#9776;</button>
+    <ul class="nav-list" id="navList">
+      <li><a class="nav-link" href="../index.html">about</a></li>
+<li><a class="nav-link active" href="../blog/index.html">blog <span class="sr-only">(current)</span></a></li>
+<li><a class="nav-link" href="../publications/index.html">publications</a></li>
+<li><a class="nav-link" href="../projects/index.html">projects</a></li>
+<li><a class="nav-link" href="../cv/index.html">cv</a></li>
+<li><a class="nav-link" href="../teaching/index.html">teaching</a></li>
+
+      <li><button id="themeToggle" class="icon-btn" aria-label="Toggle theme">&#9728;</button></li>
+    </ul>
+  </div>
+</header>
+<main class="container content">
+<div class='post'><header class='post-header'><h1>blog</h1><p class='desc'>Thoughts, notes and write-ups.</p></header><ul class='post-list'><li class='post-item'><h3><a href='#'>My First Blog Post</a></h3><p>A short description of your first post.</p><p class='meta'>Dec 01, 2026 &middot; <span class='tag'>research</span></p></li><li class='post-item'><h3><a href='#'>Notes on a Paper I Liked</a></h3><p>A short description of the second post.</p><p class='meta'>Oct 12, 2026 &middot; <span class='tag'>reading</span></p></li></ul></div>
+</main>
+<footer class="footer">
+  <div class="container">&copy; Copyright <span id="year">2026</span> Your Name. Hosted by <a href="https://pages.github.com/">GitHub Pages</a>.</div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

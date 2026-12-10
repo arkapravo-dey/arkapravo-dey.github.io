@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cv</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  (function(){var t=localStorage.getItem('theme');
+  if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+  document.documentElement.setAttribute('data-theme',t);})();
+</script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="nav-brand" href="../index.html"><span class="light">Your</span> Name</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">&#9776;</button>
+    <ul class="nav-list" id="navList">
+      <li><a class="nav-link" href="../index.html">about</a></li>
+<li><a class="nav-link" href="../blog/index.html">blog</a></li>
+<li><a class="nav-link" href="../publications/index.html">publications</a></li>
+<li><a class="nav-link" href="../projects/index.html">projects</a></li>
+<li><a class="nav-link active" href="../cv/index.html">cv <span class="sr-only">(current)</span></a></li>
+<li><a class="nav-link" href="../teaching/index.html">teaching</a></li>
+
+      <li><button id="themeToggle" class="icon-btn" aria-label="Toggle theme">&#9728;</button></li>
+    </ul>
+  </div>
+</header>
+<main class="container content">
+
+<div class="post"><header class="post-header"><h1>cv</h1>
+<p class="desc">Download the <a href="../assets/pdf/cv.pdf">PDF version</a>.</p></header>
+<h2>Education</h2>
+<div class="cv-item"><div class="cv-date">2020 &ndash; 2026</div><div><b>Ph.D., Your Field</b><br>Your University</div></div>
+<div class="cv-item"><div class="cv-date">2014 &ndash; 2018</div><div><b>B.Tech, Your Field</b><br>Your Undergraduate Institution</div></div>
+<h2>Experience</h2>
+<div class="cv-item"><div class="cv-date">2026 &ndash; now</div><div><b>Senior Researcher</b>, Your Company<br>What you work on.</div></div>
+<div class="cv-item"><div class="cv-date">2025</div><div><b>Student Researcher</b>, Another Company<br>What you worked on.</div></div>
+<h2>Skills</h2>
+<p>Python, PyTorch, JAX, C++, LaTeX</p>
+</div>
+</main>
+<footer class="footer">
+  <div class="container">&copy; Copyright <span id="year">2026</span> Your Name. Hosted by <a href="https://pages.github.com/">GitHub Pages</a>.</div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
