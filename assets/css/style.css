@@ -99,3 +99,22 @@ blockquote{border-left:4px solid var(--accent);margin:.5em 0;padding:.4em 1em;co
 @media(max-width:600px){.cv-item{flex-direction:column;gap:2px}}
 /* footer */
 .footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.9rem;text-align:center}
+
+/* publication cards */
+:root{--pub:#7c3aed}
+.pub-list{display:flex;flex-direction:column;gap:20px}
+.pub{background:var(--card);border:0;border-left:4px solid var(--pub);border-radius:8px;padding:26px 32px;gap:32px;
+  box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.pub-abbr{width:170px;flex:0 0 170px}
+.badge{display:block;background:var(--pub);color:#fff;font-size:.95rem;font-weight:700;padding:4px 8px;
+  border-radius:4px;letter-spacing:.2px}
+.pub-abbr img{border-radius:4px;margin-top:10px;background:#fff}
+.pub-body{padding-bottom:14px;border-bottom:1px dotted var(--muted)}
+.pub-title{font-weight:700;font-size:1.1rem;line-height:1.35;margin-bottom:12px}
+.pub-authors{color:var(--text);font-size:1rem}
+.pub-authors em{font-weight:400;border-bottom:1px solid var(--text)}
+.pub-venue{color:var(--text);font-size:1rem}
+.pub-links{margin-top:12px;gap:10px}
+.btn{color:var(--text);border:1px solid var(--muted);border-radius:4px;padding:3px 18px;font-size:.75rem;letter-spacing:.3px}
+.btn:hover,.btn.on{background:var(--pub);border-color:var(--pub);color:#fff}
+@media(max-width:600px){.pub{padding:20px;gap:16px}.pub-abbr{width:100%;flex:none}}
