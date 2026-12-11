@@ -118,7 +118,27 @@ blockquote{border-left:4px solid var(--accent);margin:.5em 0;padding:.4em 1em;co
 .btn{color:var(--text);border:1px solid var(--muted);border-radius:4px;padding:3px 18px;font-size:.75rem;letter-spacing:.3px}
 .btn:hover,.btn.on{background:var(--pub);border-color:var(--pub);color:#fff}
 @media(max-width:600px){.pub{padding:20px;gap:16px}.pub-abbr{width:100%;flex:none}}
-/* cv embed */
-.cv-embed{height:85vh;min-height:520px;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--card)}
-.cv-embed object,.cv-embed iframe{display:block}
-.cv-btn{display:inline-block;margin-right:8px;padding:4px 16px}
+
+/* cv (resume style) */
+.cv-pdf{color:var(--accent);vertical-align:middle;margin-left:6px}
+.cv-pdf:hover{color:var(--link);text-decoration:none}
+.cv-h{margin:1.6em 0 .6em;font-size:1.4rem;font-weight:500}
+.cv-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.cv-entry{display:flex;gap:24px;padding:18px 22px;border-bottom:1px solid var(--border)}
+.cv-entry:last-child{border-bottom:0}
+.cv-meta{flex:0 0 150px;width:150px}
+.cv-date-tag{display:inline-block;background:var(--bg);border:1px solid var(--border);border-radius:4px;
+  padding:2px 8px;font-size:.82rem;font-weight:600;color:var(--text);white-space:nowrap}
+.cv-loc{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
+.cv-main{flex:1;min-width:0}
+.cv-main h5{margin:0 0 4px;font-size:1.1rem;font-weight:600;color:var(--accent)}
+.cv-main h5 a{color:var(--accent)}
+.cv-main h6{margin:0 0 3px;font-size:.95rem;font-weight:500}
+.cv-main h6.cv-proj{color:var(--muted);font-weight:400;font-style:italic}
+.cv-main ul{margin:8px 0 0;padding-left:20px;font-size:.93rem}
+.cv-main li{margin:3px 0}
+.cv-table{width:100%;border-collapse:collapse}
+.cv-table th,.cv-table td{padding:10px 22px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+.cv-table tr:last-child th,.cv-table tr:last-child td{border-bottom:0}
+.cv-table th{width:150px;font-weight:700}
+@media(max-width:600px){.cv-entry{flex-direction:column;gap:8px}.cv-meta{width:auto;flex:none}.cv-table th{width:110px}}
