@@ -119,26 +119,42 @@ blockquote{border-left:4px solid var(--accent);margin:.5em 0;padding:.4em 1em;co
 .btn:hover,.btn.on{background:var(--pub);border-color:var(--pub);color:#fff}
 @media(max-width:600px){.pub{padding:20px;gap:16px}.pub-abbr{width:100%;flex:none}}
 
-/* cv (resume style) */
-.cv-pdf{color:var(--accent);vertical-align:middle;margin-left:6px}
-.cv-pdf:hover{color:var(--link);text-decoration:none}
-.cv-h{margin:1.6em 0 .6em;font-size:1.4rem;font-weight:500}
-.cv-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden}
-.cv-entry{display:flex;gap:24px;padding:18px 22px;border-bottom:1px solid var(--border)}
-.cv-entry:last-child{border-bottom:0}
-.cv-meta{flex:0 0 150px;width:150px}
-.cv-date-tag{display:inline-block;background:var(--bg);border:1px solid var(--border);border-radius:4px;
-  padding:2px 8px;font-size:.82rem;font-weight:600;color:var(--text);white-space:nowrap}
-.cv-loc{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
+/* cv (card timeline style) */
+.cv-pdf{display:inline-flex;align-items:center;justify-content:center;color:var(--accent);vertical-align:middle;margin-left:10px;
+  padding:4px;border-radius:8px;transition:transform .15s,background .15s,color .15s}
+.cv-pdf:hover,.cv-pdf:focus-visible{color:var(--link);background:var(--card);transform:translateY(-2px);text-decoration:none}
+.cv-h{display:flex;align-items:center;gap:12px;margin:2em 0 .9em;font-size:1.35rem;font-weight:600;letter-spacing:.2px}
+.cv-h::before{content:"";width:5px;height:1.2em;border-radius:3px;background:var(--accent)}
+.cv-h::after{content:"";flex:1;height:1px;background:var(--border)}
+.cv-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.cv-entry{display:flex;gap:28px;align-items:flex-start;background:var(--card);border:1px solid var(--border);
+  border-left:4px solid var(--accent);border-radius:10px;padding:20px 26px;box-shadow:0 1px 4px rgba(0,0,0,.10);
+  transition:transform .18s,box-shadow .18s}
+.cv-entry:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.cv-meta{flex:0 0 165px;width:165px}
+.cv-date-tag{display:inline-flex;align-items:center;gap:7px;background:var(--bg);border:1px solid var(--border);border-radius:999px;
+  padding:3px 12px;font-size:.82rem;font-weight:600;color:var(--text);white-space:nowrap}
+.cv-date-tag.now::before{content:"";width:7px;height:7px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.6);
+  animation:cvpulse 2s infinite}
+@keyframes cvpulse{70%{box-shadow:0 0 0 7px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+@media(prefers-reduced-motion:reduce){.cv-date-tag.now::before{animation:none}.cv-entry,.cv-pdf{transition:none}}
+.cv-loc{display:flex;align-items:center;gap:5px;margin-top:9px;padding-left:4px;font-size:.85rem;color:var(--muted)}
+.cv-loc svg{flex:none;opacity:.8}
 .cv-main{flex:1;min-width:0}
-.cv-main h5{margin:0 0 4px;font-size:1.1rem;font-weight:600;color:var(--accent)}
-.cv-main h5 a{color:var(--accent)}
-.cv-main h6{margin:0 0 3px;font-size:.95rem;font-weight:500}
-.cv-main h6.cv-proj{color:var(--muted);font-weight:400;font-style:italic}
-.cv-main ul{margin:8px 0 0;padding-left:20px;font-size:.93rem}
+.cv-org{margin:0 0 4px;font-size:1.15rem;font-weight:600;line-height:1.3;color:var(--accent)}
+.cv-org a{color:var(--accent)} .cv-org a:hover{color:var(--link)}
+.cv-role{margin:0;font-size:.98rem;font-weight:500;color:var(--text)}
+.cv-sub{margin:2px 0 0;font-size:.92rem;color:var(--muted)}
+.cv-proj{margin:2px 0 0;font-size:.92rem;color:var(--muted);font-style:italic}
+.cv-main ul{margin:10px 0 0;padding-left:20px;font-size:.93rem}
 .cv-main li{margin:3px 0}
 .cv-table{width:100%;border-collapse:collapse}
 .cv-table th,.cv-table td{padding:10px 22px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
 .cv-table tr:last-child th,.cv-table tr:last-child td{border-bottom:0}
 .cv-table th{width:150px;font-weight:700}
-@media(max-width:600px){.cv-entry{flex-direction:column;gap:8px}.cv-meta{width:auto;flex:none}.cv-table th{width:110px}}
+@media(max-width:600px){
+  .cv-entry{flex-direction:column;gap:12px;padding:16px 18px}
+  .cv-meta{width:auto;flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+  .cv-loc{margin-top:0;padding-left:0}
+  .cv-table th{width:110px}
+}
