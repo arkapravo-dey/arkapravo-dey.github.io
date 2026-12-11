@@ -118,3 +118,7 @@ blockquote{border-left:4px solid var(--accent);margin:.5em 0;padding:.4em 1em;co
 .btn{color:var(--text);border:1px solid var(--muted);border-radius:4px;padding:3px 18px;font-size:.75rem;letter-spacing:.3px}
 .btn:hover,.btn.on{background:var(--pub);border-color:var(--pub);color:#fff}
 @media(max-width:600px){.pub{padding:20px;gap:16px}.pub-abbr{width:100%;flex:none}}
+/* cv embed */
+.cv-embed{height:85vh;min-height:520px;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--card)}
+.cv-embed object,.cv-embed iframe{display:block}
+.cv-btn{display:inline-block;margin-right:8px;padding:4px 16px}
