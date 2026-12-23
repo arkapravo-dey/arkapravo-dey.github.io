@@ -21,3 +21,18 @@
   });
   var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
 })();
+
+// gallery: open a photo full size
+(function(){
+  var box=document.getElementById('lightbox');
+  if(!box||!box.showModal) return;
+  var big=box.querySelector('img');
+  document.querySelectorAll('.gallery-grid a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      big.src=a.href; big.alt=a.querySelector('img').alt;
+      box.showModal();
+    });
+  });
+  box.addEventListener('click',function(e){if(e.target===box) box.close();});
+})();

@@ -158,3 +158,14 @@ blockquote{border-left:4px solid var(--accent);margin:.5em 0;padding:.4em 1em;co
   .cv-loc{margin-top:0;padding-left:0}
   .cv-table th{width:110px}
 }
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-grid figure{margin:0}
+.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:8px;border:1px solid var(--border)}
+.gallery-grid figcaption{margin-top:6px;font-size:.85rem;line-height:1.4;color:var(--muted)}
+@media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}}
+.lightbox{border:0;padding:0;background:transparent;max-width:95vw;max-height:95vh;overflow:visible}
+.lightbox::backdrop{background:rgba(0,0,0,.85)}
+.lightbox img{display:block;max-width:95vw;max-height:85vh;border-radius:6px}
+.lightbox form{text-align:right}
+.lightbox button{background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
